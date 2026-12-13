@@ -2,8 +2,7 @@
 # Lives in a separate PUBLIC repo (public repos get unlimited free Actions minutes). Contains no secrets: the URL is public anyway.
 name: keep-warm
 on:
-  schedule:
-    - cron: "*/10 * * * *"     # GitHub may delay scheduled runs by a few minutes; F1 unloads after ~20 min idle
+  # Scheduled pings retired. Manual dispatch remains available.
   workflow_dispatch: {}
 jobs:
   ping:
